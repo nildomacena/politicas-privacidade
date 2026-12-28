@@ -17,7 +17,7 @@
     <div class="container">
         <h1>Política de privacidade</h1>
     <h2>Alagoas Preço Baixo</h2>
-    <p>Esta política descreve o tratamento de dados no Alagoas Preço Baixo a partir da versão 2.0.3, operado por Ednildo Macena. Atualizada em 20 de dezembro de 2026, com as notificações da versão 2.0.6.</p>
+    <p>Esta política descreve o tratamento de dados no Alagoas Preço Baixo a partir da versão 2.0.3, operado por Ednildo Macena. Atualizada em 28 de dezembro de 2026 para incluir os alertas de preço e a importação de NFC-e.</p>
 
     <h3>Conta e recursos pessoais</h3>
     <p>Você pode pesquisar preços sem criar uma conta. Se você entrar com e-mail, Google ou Apple, usamos o Firebase Authentication para autenticar você e manter sua sessão. Tratamos o endereço de e-mail, o identificador da conta e o nome exibido que você informar ou que o provedor disponibilizar. Quando você está conectado, usamos sua conta para sincronizar listas de compras e o histórico de produtos consultados.</p>
@@ -25,11 +25,17 @@
     <h3>Localização e câmera</h3>
     <p>Com sua permissão, usamos a localização do aparelho para procurar preços e estabelecimentos próximos. O aplicativo pode enviar à nossa API as coordenadas usadas na pesquisa. Para buscar os preços, a API repassa essas coordenadas, sem identificar você, ao serviço de preços da Secretaria da Fazenda de Alagoas (SEFAZ/AL). Você também pode escolher o município no aplicativo e alterar a permissão nos ajustes do aparelho. Usamos a câmera para ler códigos de barras e, se você optar por publicar uma oferta, fotografá-la. A leitura do código ocorre no aparelho. Enviamos o código reconhecido para a consulta de produtos.</p>
 
+    <h3>Cupons fiscais e simulação de compras</h3>
+    <p>Em Minhas compras, você pode importar uma NFC-e de Alagoas pela câmera, por uma foto ou pelo link. A leitura da imagem ocorre no aparelho. Ao importar a nota, o aplicativo envia o link à nossa API, que consulta a SEFAZ/AL e devolve os dados da compra sem os identificadores do consumidor. Ao simular preços, o aplicativo envia à API o CNPJ do emissor e dados dos produtos, como código, unidade e descrição. O servidor usa esses dados durante a consulta.</p>
+    <p>Quando você salva uma compra, o título, o estabelecimento, a data, os itens e os valores ficam no armazenamento local do aplicativo, separados por conta ou visitante. Você pode apagar uma compra em Minhas compras. Com sua permissão, o aplicativo usa a localização atual para estimar, no próprio aparelho, o trajeto e o custo de combustível da simulação.</p>
+
     <h3>Ofertas da comunidade</h3>
     <p>Quando você publica uma oferta ou envia uma denúncia, recebemos as informações que você preenche e, no caso de uma publicação, a foto que escolher enviar. As ofertas aprovadas podem ser vistas por outras pessoas. Podemos enviar a foto e o texto da oferta à OpenAI para moderação automatizada. Evite colocar pessoas, documentos ou dados pessoais no texto ou na foto.</p>
 
     <h3>Notificações</h3>
-    <p>No Android, a partir da versão 2.0.6, você pode ativar avisos sobre as ofertas que publica. Os avisos vêm desligados. Se você os ativar, o aplicativo pede a permissão de notificações do aparelho e envia à nossa API um identificador gerado para a instalação e o token do Firebase Cloud Messaging, vinculados à sua conta. Usamos esses dados somente para avisar quando a análise de uma oferta sua terminar: se ela foi publicada, recusada ou retirada. O texto do aviso, que pode incluir o título da oferta, é entregue pelo Firebase Cloud Messaging, do Google. Não usamos as notificações para propaganda. Você pode desligar os avisos em Perfil › Notificações ou nos ajustes do aparelho. Ao desligar os avisos, sair da conta ou excluir a conta, removemos o registro do aparelho. O registro de cada aviso já processado é apagado após 30 dias.</p>
+    <p>No Android e no iOS, você pode ativar avisos sobre as ofertas que publica e sobre preços de produtos que acompanha. Ao ativar os avisos, o aplicativo pede a permissão de notificações e envia à nossa API um identificador da instalação e o token do Firebase Cloud Messaging, vinculados à sua conta. O Firebase Cloud Messaging, do Google, entrega essas notificações, que podem incluir o resultado da moderação e o título da oferta ou os dados do preço localizado, como produto, valor, estabelecimento e distância.</p>
+    <p>Quando você cria um alerta de preço, guardamos, associados à sua conta, o código de barras, a regra de preço, o raio e as coordenadas de referência arredondadas a quatro casas decimais. Usamos esses dados para verificar vendas do produto dentro da distância escolhida. Você pode editar ou excluir o alerta no aplicativo. Ao excluir a conta, os alertas também são removidos da base ativa.</p>
+    <p>Usamos os avisos para os recursos que você ativar. Você pode desligá-los em Perfil › Notificações ou nos ajustes do aparelho. Ao desligar todos os avisos pelo aplicativo, sair da conta ou excluir a conta, removemos o registro da instalação. Apagamos o registro dos avisos processados após 30 dias.</p>
 
     <h3>Serviços externos</h3>
     <p>Usamos o Firebase, do Google, para autenticação, entrega de notificações e serviços associados. Ao usar a opção de login da Apple, a Apple participa da autenticação. Ao escolher abrir um mapa, uma publicação de origem ou o contato comercial, você será encaminhado ao serviço correspondente, que aplica a própria política de privacidade.</p>
